@@ -1,0 +1,22 @@
+{
+  "name": "hello-ping-v1-backend",
+  "version": "1.0.0",
+  "description": "Minimal ping service backend for hello-ping-v1 project",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest"
+  },
+  "keywords": ["ping", "api", "express"],
+  "author": "agentveroke-star",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
